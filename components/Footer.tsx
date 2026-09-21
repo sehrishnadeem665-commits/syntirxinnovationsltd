@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Mail, MapPin, Linkedin, Twitter, Github } from 'lucide-react';
+import { Mail, MapPin, Phone, Linkedin, Twitter, Github } from 'lucide-react';
 import { Logo } from '@/components/Logo';
 
 const footerLinks = {
@@ -50,6 +50,13 @@ export function Footer() {
               >
                 <Mail className="h-4 w-4 shrink-0 text-accent" />
                 <span>info@syntrixinnovationsltd</span>
+              </a>
+              <a
+                href="tel:+447480298966"
+                className="flex items-center gap-2 text-sm text-white/60 transition-colors hover:text-white"
+              >
+                <Phone className="h-4 w-4 shrink-0 text-accent" />
+                <span>+44 7480 298966</span>
               </a>
             </div>
             <div className="mt-6 flex gap-3">
